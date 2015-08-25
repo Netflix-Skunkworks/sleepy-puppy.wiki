@@ -110,8 +110,8 @@ Next you can save the config file below to:
 ```Nginx
    server {
         listen      0.0.0.0:443 ssl;
-        ssl_certificate /usr/local/etc/openssl/certs/server.crt;
-        ssl_certificate_key /usr/local/etc/openssl/certs/server.key;
+        ssl_certificate /etc/ssl/certs/server.crt;
+        ssl_certificate_key /etc/ssl/private/server.key;
         access_log  /var/log/nginx/access.log;
         error_log   /var/log/nginx/error.log;
 
