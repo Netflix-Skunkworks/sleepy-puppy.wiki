@@ -205,11 +205,13 @@ user = root
 
 You can start supervisor and use the configuration file included with Sleepy-Puppy (after modifying command paths and users):
 
+```
 sudo -s
 cd /path/to/sleepy-puppy
 source sleepyenv/bin/activate
 cd /path/to/sleepy-puppy/supervisor
 supervisord -c supervisord.ini
+```
 
 If something is not starting correctly, you can view the Supervisor log file located at `/var/log/supervisord.log`.
 
