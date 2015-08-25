@@ -14,7 +14,7 @@ This test install section will get you setup quickly in a non-production environ
     git clone https://github.com/sbehrens/sleepy-puppy.git
 ###Setup a Virtual Environment###
 
-    sudo pip install virtualenv
+    sudo pip install virtualenv setuptools
     cd sleepy-puppy/
     virtualenv sleepyenv
     source sleepyenv/bin/activate
