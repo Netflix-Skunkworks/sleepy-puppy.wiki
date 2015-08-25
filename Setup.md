@@ -71,7 +71,7 @@ sudo cp server.key /etc/ssl/private
 Once these two files are in your /etc/ssl/certs and /etc/ssl/private, you are ready to move on in this guide.
 
 ## Nginx
-Sketchy uses Gunicorn to serve up content on its internal 127.0.0.1 address. Nginx listens on 0.0.0.0 and proxies connections to Gunicorn for processing.
+Sleepy Puppy uses Gunicorn to serve up content on its internal 127.0.0.1 address. Nginx listens on 0.0.0.0 and proxies connections to Gunicorn for processing.
 
 ### Start Gunicorn
 
@@ -115,7 +115,7 @@ Next you can save the config file below to:
         access_log  /var/log/nginx/access.log;
         error_log   /var/log/nginx/error.log;
 
-        root /apps/sketchy;
+        root /apps/sleepy-puppy;
 
         location / {
             proxy_set_header X-Forward-For $proxy_add_x_forwarded_for;
