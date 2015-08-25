@@ -11,7 +11,7 @@ This test install section will get you setup quickly in a non-production environ
 
 ###Grab the repo
 
-    git clone https://github.com/sbehrens/sleepy-puppy.git
+    git clone https://github.com/netflix/sleepy-puppy.git
 ###Setup a Virtual Environment###
 
     sudo pip install virtualenv setuptools
