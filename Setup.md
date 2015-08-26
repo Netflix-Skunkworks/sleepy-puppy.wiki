@@ -6,6 +6,12 @@ Sleepy Puppy uses:
 * pip
 * git
 
+For this setup guide, we will be using the following folder for installation:
+
+```
+/apps/sleepy-puppy
+```
+
 ##Test Setup##
 This test install section will get you setup quickly in a non-production environment.
 
@@ -14,7 +20,8 @@ This test install section will get you setup quickly in a non-production environ
 ```sudo apt-get -y -q install python-dev python-psycopg2 libpq-dev libffi-dev```
 
 ###Grab the repo
-
+    
+    cd /apps
     git clone https://github.com/netflix/sleepy-puppy.git
 ###Setup a Virtual Environment###
 
