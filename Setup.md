@@ -103,6 +103,9 @@ sudo touch /var/log/nginx/error.log
 You will need to modify the following directive to the path where you have pulled Sleepy Puppy in the example sleepy-puppy.conf file below:
 
 `root /apps/sleepy-puppy;`
+`servername public_name_of_your_server`
+
+If you do not set the `servername` directive, Nginx will try to forward everything to localhost.  
 
 Next you can save the config file below to:
 
