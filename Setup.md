@@ -9,6 +9,10 @@ Sleepy Puppy uses:
 ##Test Setup##
 This test install section will get you setup quickly in a non-production environment.
 
+###Install these packages
+
+```sudo apt-get -y -q install python-dev python-psycopg2 libpq-dev libffi-dev```
+
 ###Grab the repo
 
     git clone https://github.com/netflix/sleepy-puppy.git
@@ -69,6 +73,15 @@ sudo cp server.key /etc/ssl/private
 ```
 
 Once these two files are in your /etc/ssl/certs and /etc/ssl/private, you are ready to move on in this guide.
+
+## Database Options
+Sleepy Puppy uses SQLAlchemy which allows you to use SQLite, MySQL or Postgres.  For production we suggest either MySQL or PostGres.  
+
+You can navigate to the [Database Configuration](https://github.com/Netflix/sleepy-puppy/wiki/Configuration#database-configuration) page for detailed instructions on how to set your connect string.  An example is below (config-default.py):
+
+```
+SQLALCHEMY_DATABASE_URI = 'mysql://sleepydb:super_password@sleepy.blahblah.us-west-1.rds.amazonaws.com:3306/sleepy'
+```  
 
 ## Nginx
 Sleepy Puppy uses Gunicorn to serve up content on its internal 127.0.0.1 address. Nginx listens on 0.0.0.0 and proxies connections to Gunicorn for processing.
