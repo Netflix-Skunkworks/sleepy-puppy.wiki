@@ -8,7 +8,11 @@ Docker is the fastest way to try out Sleepy Puppy.  This is for **Play** only, a
 
 Clone the Docker files and launch
 >git clone https://github.com/Netflix/sleepy-puppy-docker
+
+Run Docker compose
 >cd sleepy-puppy-docker && docker-compose-up
+
+Determine boot2docker ip
 >boot2docker ip
 
 Once you have the ip address for boot2docker you can log into Sleepy Puppy with:
