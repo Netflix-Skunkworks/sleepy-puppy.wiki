@@ -25,3 +25,6 @@ The default PuppyScript generates useful capture metadata including the url, DOM
 Sleepy Puppy exposes an API for users who may want to develop plugins for scanners such as Burp or Zap.
 
 [API Documentation](https://github.com/sbehrens/sleepy-puppy/wiki/API)
+
+##How Do I Try It Out?##
+Our [Docker](https://github.com/sbehrens/sleepy-puppy/wiki/API) page is the fastest way to try out Sleepy Puppy.  The [setup guide](https://github.com/sbehrens/sleepy-puppy/wiki/setup) has examples on how to setup Sleepy Puppy for test as well as as more production setup using SSL and Nginx.  
