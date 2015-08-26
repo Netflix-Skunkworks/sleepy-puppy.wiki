@@ -56,7 +56,7 @@ source sleepyenv/bin/activate
 
 ###Run the Flask Application###
 
-    python manage.py runserver --host 0.0.0.0 --port 8000
+    python manage.py runserver --host 127.0.0.1 --port 8000
 
 Now that Sleepy Puppy is running, visit the host at: http://127.0.0.1:8000 and log in using the default credentials *admin/[the password you used]*.
 
@@ -97,7 +97,7 @@ Sleepy Puppy uses Gunicorn to serve up content on its internal 127.0.0.1 address
 
 ```
 cd /app/sleepy-puppy
-gunicorn -w 4 -b 0.0.0.0:8000 sleepypuppy:app
+gunicorn -w 4 -b 127.0.0.1:8000 sleepypuppy:app
 ```
 
 ### Install Nginx
