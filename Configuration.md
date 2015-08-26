@@ -55,7 +55,7 @@ MAIL_SENDER = os.getenv('sender', 'monterey@saasmail.netflix.com')
 ALLOWED_DOMAINS = []
 ```
 
-## Security Setup
+## Security Configuration
 The following directives are used to control your application key and CSRF key.  You should change these keys before deploying in production.  
 
 ```python
@@ -64,7 +64,7 @@ SECRET_KEY = os.getenv('secret_key', 'ThiSISMYDEEPDARKSECRET!@#')
 CSRF_ENABLED = True
 CSRF_SESSION_KEY = os.getenv('csrf_session_key', 'ThiSISMYDARKDARKDARKSECRET!@#')
 ```
-## Database Setup
+## Database Configuration
 Sleepy Puppy uses SQLAlchmey for object relational mapping.  The Database URI can be set as an environmental variable.  The Database URI is set in the following directive in `config-default.py`:
 
 ```python
