@@ -6,7 +6,7 @@ Sleepy Puppy uses:
 * pip
 * git
 
-For this setup guide, we will be using the following folder for installation:
+For this setup guide, we will assume you are running on Ubuntu and you are using the following folder for installation:
 
 ```
 /apps/sleepy-puppy
