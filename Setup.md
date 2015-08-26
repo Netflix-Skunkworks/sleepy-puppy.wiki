@@ -90,6 +90,11 @@ You can navigate to the [Database Configuration](https://github.com/Netflix/slee
 SQLALCHEMY_DATABASE_URI = 'mysql://sleepydb:super_password@sleepy.blahblah.us-west-1.rds.amazonaws.com:3306/sleepy'
 ```  
 
+## Configure Callback
+Sleepy puppy needs to know where the payloads should call back too.  This is set in the `HOSTNAME` setting in `config-default.py`.  You can either hardcode in your hostname in config-default or set an environment variable like:
+
+> export host=<your host ip or hostname>
+
 ## Nginx
 Sleepy Puppy uses Gunicorn to serve up content on its internal 127.0.0.1 address. Nginx listens on 0.0.0.0 and proxies connections to Gunicorn for processing.
 
