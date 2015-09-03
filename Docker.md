@@ -20,7 +20,7 @@ Replace the host variable in `docker-compose.yaml` with that IP
 ```
 
 Run Docker compose
->cd sleepy-puppy-docker && docker-compose-up
+>cd sleepy-puppy-docker && docker-compose up
 
 Using the ip address for boot2docker you can log into Sleepy Puppy with:
 
