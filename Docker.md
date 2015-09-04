@@ -3,15 +3,15 @@ Docker is the fastest way to try out Sleepy Puppy.  This is for **Play** only.  
 
 ## Requirements
 * Latest version of [Docker Toolbox](https://www.docker.com/toolbox)
-* Running boot2docker vm
+* A vm you have created with docker-machine
 * Terminal with all docker env variables set
 
 Clone the Docker files and launch
 >git clone https://github.com/Netflix/sleepy-puppy-docker
 
-Determine the ip address of your boot2docker vm
+Determine the ip address of your docker vm
 
-> boot2docker ip
+> docker-machine ls
 
 Replace the host variable in `docker-compose.yaml` with that IP
 
