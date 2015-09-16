@@ -94,12 +94,12 @@ curl -v -H "Content-Type: application/json" -H "Token: 7bf26bd2a9782a3a3422b6abb
 
 | HTTP Method | URI | ACTION |
 | ----------- | --- | ------ |
-| GET | http://[hostname]/api/assessment_payloads/<assessment> | Retrieve an ordered list of PuppyScripts for a Payload |
+| GET | http://[hostname]/api/assessment_payloads/<assessment_id> | Retrieve an ordered list of PuppyScripts for a Payload |
 
-Here is an example to retrieve a list of PuppyScripts for a Payload using curl:
+Here is an example to retrieve a list of Payloads for an Assessment using curl:
 
 ```bash
-curl -v -H "Content-Type: application/json" -H "Token: 7bf26bd2a9782a3a3422b6abb5c2d0ebe58999a984bf0bcf8197f56f84f0c878cfd37c76c0339b12" -X GET https://127.0.0.1:443/api/puppyscript_loader/1?a=2
+curl -v -H "Content-Type: application/json" -H "Token: 7bf26bd2a9782a3a3422b6abb5c2d0ebe58999a984bf0bcf8197f56f84f0c878cfd37c76c0339b12" -X GET https://127.0.0.1:443/api/assessment_payloads/1
 ```
 
 ##Payload API##
