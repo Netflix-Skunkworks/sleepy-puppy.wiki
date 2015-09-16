@@ -40,7 +40,7 @@ Here is an example for creating a new Assessment:
 | name | string | True | The application or assessment identifier |
 | snooze | boolean | False | Stop captures and/or generic collector for this assessment |
 | run_once | boolean | False | Collect a capture and/or generic collector for each payload only once for this assessment |
-| access_log_enabled | False | True | Record access log requests for any payload accessed for this assessment |
+| access_log_enabled | boolean | True | Record access log requests for any payload accessed for this assessment |
 Here is an example to create a new Assessment using curl:
 
 ```bash
