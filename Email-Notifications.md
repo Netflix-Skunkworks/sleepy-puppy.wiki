@@ -1,7 +1,7 @@
 ##Email Notifications##
 You can subscribe to assessments to receive email notifications whenever a payload fires in that assessment.  
 
-Users who want to recieve notifications can simply edit the user model and provide which assessments and an email address to receive the notifications:
+Users who want to receive notifications can simply edit the user model and provide which assessments and an email address to receive the notifications:
 
 ![](http://i.imgur.com/d9c1iUh.png)
 
