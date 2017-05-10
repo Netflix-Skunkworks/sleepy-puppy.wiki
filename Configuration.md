@@ -65,7 +65,7 @@ CSRF_ENABLED = True
 CSRF_SESSION_KEY = os.getenv('csrf_session_key', 'ThiSISMYDARKDARKDARKSECRET!@#')
 ```
 ## Database Configuration
-Sleepy Puppy uses SQLAlchmey for object relational mapping.  The Database URI can be set as an environmental variable.  The Database URI is set in the following directive in `config-default.py`:
+Sleepy Puppy uses SQLAlchemy for object relational mapping.  The Database URI can be set as an environmental variable.  The Database URI is set in the following directive in `config-default.py`:
 
 ```python
 # Database setup
