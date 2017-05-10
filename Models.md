@@ -101,7 +101,7 @@ You can examine the captured cookies by clicking "View Cookies":
 
 ![Cookie View](http://i.imgur.com/6SRqsHB.png "Cookie View")
 
-As well as the DOM, which also hightlights where in the code your payload was executed:
+As well as the DOM, which also highlights where in the code your payload was executed:
 
 ![DOM View](http://i.imgur.com/ddOkzIm.png "DOM View")
 
