@@ -17,7 +17,7 @@ This test install section will get you setup quickly in a non-production environ
 
 ###Install these packages
 
-```sudo apt-get -y -q install python-dev python-psycopg2 libpq-dev libffi-dev```
+```sudo apt-get -y -q install python-dev python-psycopg2 libpq-dev libffi-dev libjpeg-dev zlib1g-dev```
 
 ###Grab the repo
     
